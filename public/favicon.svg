@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Dark rounded background -->
+  <rect width="64" height="64" rx="14" fill="#0F0F18"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <!-- Left plate -->
+  <rect x="4"  y="16" width="10" height="32" rx="3" fill="url(#g)"/>
+  <!-- Left collar -->
+  <rect x="14" y="22" width="7"  height="20" rx="2" fill="url(#g)"/>
+  <!-- Bar -->
+  <rect x="21" y="28" width="22" height="8"  rx="3" fill="url(#g)"/>
+  <!-- Right collar -->
+  <rect x="43" y="22" width="7"  height="20" rx="2" fill="url(#g)"/>
+  <!-- Right plate -->
+  <rect x="50" y="16" width="10" height="32" rx="3" fill="url(#g)"/>
+</svg>
